@@ -1,0 +1,193 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Layout */
+.app {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  flex-shrink: 0;
+  background-color: #1e293b;
+  color: white;
+  padding: 25px 20px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 13px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.sidebar li:hover {
+  background-color: #334155;
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.brand-logo {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  background: transparent;
+}
+
+.brand h2 {
+  font-size: 19px;
+  margin: 0;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Navbar */
+.navbar {
+  height: 85px;
+  padding: 15px 30px;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-left h2 {
+  font-size: 22px;
+  color: #1e293b;
+}
+
+.navbar-left p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.notification {
+  font-size: 21px;
+  cursor: pointer;
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #1e293b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 220px;
+    padding: 20px 15px;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .sidebar {
+    width: 100px;
+    padding: 15px 8px;
+  }
+
+  .sidebar h2 {
+    font-size: 14px;
+  }
+
+  .sidebar li {
+    padding: 12px 5px;
+    font-size: 12px;
+  }
+
+  .navbar {
+    padding: 15px 10px;
+  }
+
+  .navbar-left h2 {
+    font-size: 18px;
+  }
+
+  .navbar-left p {
+    font-size: 11px;
+  }
+}
+
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+.nav-item svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background-color: #334f80;
+}
