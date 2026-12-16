@@ -1,4 +1,3 @@
-
 import {
   LayoutDashboard,
   Package,
@@ -10,7 +9,12 @@ import {
   Settings
 } from "lucide-react";
 
+import { useState } from "react";
+
 function Sidebar() {
+
+  const [activeMenu, setActiveMenu] = useState("Dashboard");
+
   return (
     <aside className="sidebar">
 
@@ -21,45 +25,71 @@ function Sidebar() {
 
       <nav>
         <ul>
-          <li className="nav-item active">
+
+          <li
+            className={activeMenu === "Dashboard" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Dashboard")}
+          >
             <LayoutDashboard />
             <span>Dashboard</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Products" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Products")}
+          >
             <Package />
             <span>Products</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Inventory" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Inventory")}
+          >
             <Warehouse />
             <span>Inventory</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Sales" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Sales")}
+          >
             <ShoppingCart />
             <span>Sales</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Purchases" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Purchases")}
+          >
             <ShoppingBag />
             <span>Purchases</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Suppliers" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Suppliers")}
+          >
             <Truck />
             <span>Suppliers</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Reports" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Reports")}
+          >
             <BarChart3 />
             <span>Reports</span>
           </li>
 
-          <li className="nav-item">
+          <li
+            className={activeMenu === "Settings" ? "nav-item active" : "nav-item"}
+            onClick={() => setActiveMenu("Settings")}
+          >
             <Settings />
             <span>Settings</span>
           </li>
+
         </ul>
       </nav>
 
